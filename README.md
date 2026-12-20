@@ -1,2 +1,11 @@
-# Lumen-Launcher
-Lumen Launcher для Minecraft Java Edition • Установщик и переносная версия для Windows x64
+# Lumen Launcher
+
+Лаунчер Minecraft Java Edition для Windows x64. Управляйте сборками, модами, скинами и серверами в одном окне.
+
+[Скачать последнюю стабильную версию](https://github.com/Bobbyntnh556/Lumen-Launcher/releases/latest) · [Все выпуски](https://github.com/Bobbyntnh556/Lumen-Launcher/releases)
+
+Выберите **Setup** для установки или **Portable** для запуска без установки. Обе версии хранят игровые данные в `%APPDATA%\.lumen-launcher`. Для игры нужен аккаунт Microsoft с лицензией Minecraft.
+
+С версии 1.1.0 откройте **Настройки → Обновления**. Стабильный канал предлагает обычные выпуски. Канал «Бета» также включает предварительные версии. Перед установкой закройте игру, локальные серверы и лаунчер. Копии настроек находятся в `%APPDATA%\.lumen-launcher\backups`.
+
+В разделе Releases размещаются готовые программы. Автоматические архивы GitHub содержат только материалы этой страницы.
